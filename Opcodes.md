@@ -1,7 +1,7 @@
 Available opcodes are:
 
 
-`
+```
 NOP  --Does absolutely nothing
 ADD  --ADD second value to the first value and write to the first
 SUB  --SUBtract second value from the first value and write to the first
@@ -27,4 +27,4 @@ POP  --POP from the stack to the second
 MOD  --MODulus first % second to the first
 HLT  --HaLT
 JNZ  --Jump to the second address when first is Not Zero
-`
+```
