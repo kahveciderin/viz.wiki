@@ -34,4 +34,4 @@ CON  --CONnect a peripheral with id first to the virtual port second
 DCN  --DisCoNnect the peripheral connected to the firstth port
 ```
 
-Be aware that the stdin and stdout is connected to the virtual port 0 by default
+Note that the stdin and stdout is connected to the virtual port 0 by default
